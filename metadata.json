@@ -1,0 +1,6 @@
+{
+  "name": "智慧日照家庭聯絡簿系統",
+  "description": "專為日照中心打造的智慧家庭聯絡簿暨家屬雙向溝通管理系統，整合 LINE LIFF 家屬行動端、護理師與主任問題分流、照服員每日聯絡簿、安全照片管理、AI 文字整理與繁體中文 PDF 報表。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
